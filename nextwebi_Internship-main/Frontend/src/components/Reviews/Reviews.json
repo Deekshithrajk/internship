@@ -1,0 +1,26 @@
+[
+  {
+    "image": "/assets/review1.png",
+    "name": "John Doe",
+    "rating": 4,
+    "text": "The intuitive design and smart features of Capable made it easy to find meaningful connections. It's become my go-to app."
+  },
+  {
+    "image": "/assets/review2.png",
+    "name": "Emily Johnson",
+    "rating": 5,
+    "text": "I love how Capable helps me stay in touch with friends and meet new people. The app is user-friendly and effective."
+  },
+  {
+    "image": "/assets/user2.png",
+    "name": "Michael Brown",
+    "rating": 5,
+    "text": "With Capable, I've expanded my circle and found genuine connections. The smooth interface makes socializing so easy."
+  },
+  {
+    "image": "/assets/review1.png",
+    "name": "Michael Brown",
+    "rating": 4,
+    "text": "With Capable, I've expanded my circle and found genuine connections. The smooth interface makes socializing so easy."
+  }
+]
